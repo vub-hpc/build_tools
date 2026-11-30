@@ -95,7 +95,7 @@ VALID_TOOLCHAINS = {
         'subdir': '2025a',
     },
     '2026.1': {
-        'toolchains': ['foss', 'intel'],
+        'toolchains': ['foss', 'intel', 'lfoss'],
         'subdir': '2026.1',
     },
     '25.1': {
