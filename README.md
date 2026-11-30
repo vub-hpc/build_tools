@@ -76,7 +76,7 @@ ln -sr ~/EB5/easybuild-framework/eb ~/EB5/eb5env/bin/eb
 ln -sr ~/EB5/easybuild-easyconfigs/easybuild/easyconfigs/ ~/EB5/vsc-software-stack/easybuild
 
 # install/update build_tools
-git -C ~/EB5/vsc-software-stack/site-vub pull
+git -C ~/EB5/build_tools pull
 python -m pip install ~/EB5/build_tools --no-deps --upgrade
 ```
 ### Testing
