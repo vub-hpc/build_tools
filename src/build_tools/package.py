@@ -16,7 +16,7 @@ Package information of build_tools
 @author: Alex Domingo (Vrije Universiteit Brussel)
 """
 
-VERSION = '5.0.6'
+VERSION = '5.0.7'
 
 AUTHOR = {
     'wp': 'Ward Poelmans',
