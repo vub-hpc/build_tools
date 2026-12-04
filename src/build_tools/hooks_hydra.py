@@ -56,6 +56,7 @@ SOFTWARE_GROUPS = {
     'Mathematica': 'brusselall',  # site license
     'MATLAB': 'brusselall',  # site license
     'Morfeo': 'bmorfeo',
+    'Pointwise': 'bpointwise',
     'Q-Chem': 'bqchem',
     'QuantumATK': 'bquantumatk',
     'ReaxFF': 'breaxff',
